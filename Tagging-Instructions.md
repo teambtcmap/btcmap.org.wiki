@@ -28,9 +28,10 @@ Please use the following guidance when editing locations:
 ## Legacy tags
 
 `payment:bitcoin=yes` - This is a very popular legacy tag implying both `currency:XBT=yes` and `payment:onchain=yes`.
+
 `currency:BTC=yes` - This is a less popular tag, although has some use.
 
-We still search for these tags for display in the apps, but we won't be specific on the payment types supported. You should consider removing them and updating with the current tagging rules.
+We still search for these tags for general display in the apps, but we won't be specific on the payment types supported. You should consider removing them and updating with the current tagging rules.
 
 ## Points, not Ways
 
