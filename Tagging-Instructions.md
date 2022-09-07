@@ -19,7 +19,7 @@ Please use the following guidance when editing locations:
 
 `payment:onchain=yes` - This denotes that onchain *payments* are accepted.
 
-`payment:lightning=yes ` - This denotes that Lightning *payments* are accepted.
+`payment:lightning=yes` - This denotes that Lightning *payments* are accepted.
 
 `payment:lightning_contactless=yes` - This denotes that NFC Lightning *payments* are accepted.
 
