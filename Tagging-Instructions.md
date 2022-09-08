@@ -2,10 +2,10 @@
 
 We'll have a form on our website soon. In the meantime hit us up on the [BTC Map Discord](https://discord.gg/wPqva83uzq).
 
-You'll be editing like a Super Shadowy Coder in no time!
+You'll be editing like a Shadowy Supercoder in no time!
 
 
-# Shadowy Super Coders
+# Shadowy Supercoders
 
 Once you have an OpenStreetMap account, you can use the [OSM iD web app](https://learnosm.org/en/beginner/id-editor/#the-id-editor) to edit the maps directly on [OpenStreetMap.org](https://www.openstreetmap.org/edit).
 
@@ -27,7 +27,7 @@ Please use the following guidance when editing locations:
 
 ## Legacy tags
 
-`payment:bitcoin=yes` - This is a very popular legacy tag implying both `currency:XBT=yes` and `payment:onchain=yes`.
+`payment:bitcoin=yes` - This is a very popular legacy tag implying both `currency:XBT=yes` and `payment:onchain=yes`. You should remove the `payment:bitcoin=yes` tag when adding the `currency:XBT=yes` tag.
 
 `currency:BTC=yes` - This is a less popular tag, although has some use.
 
@@ -35,4 +35,4 @@ We still search for these tags for general display in the apps, but we won't be 
 
 ## Points, not Ways
 
-Please tag points not ways. If ways already exist, consider adding a point.
+Please tag _points_ and not _ways_. If ways already exist, consider adding a point in addition.
