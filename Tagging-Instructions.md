@@ -1,6 +1,6 @@
 # Noobs
 
-We'll have a form on our website soon. In the meantime hit us up on the [BTC Map Discord](https://discord.gg/9mHeTgX2zb).
+We'll have a form on our website soon. In the meantime hit us up on the [BTC Map Discord](https://discord.gg/wPqva83uzq).
 
 You'll be editing like a Super Shadowy Coder in no time!
 
