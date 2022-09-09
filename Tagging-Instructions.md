@@ -11,6 +11,10 @@ Once you have an OpenStreetMap account, you can use the [OSM iD web app](https:/
 
 Please use the following guidance when editing locations:
 
+## Points, not Ways
+
+Please tag _points_ and not _ways_. If ways already exist, consider adding a point in addition.
+
 ## Required tags
 
 `currency:XBT=yes` - This denotes the Bitcoin *currency* is generally accepted.
@@ -32,7 +36,3 @@ Please use the following guidance when editing locations:
 `currency:BTC=yes` - This is a less popular tag, although has some use.
 
 We still search for these tags for general display in the apps, but we won't be specific on the payment types supported. You should consider removing them and updating with the current tagging rules.
-
-## Points, not Ways
-
-Please tag _points_ and not _ways_. If ways already exist, consider adding a point in addition.
