@@ -33,6 +33,6 @@ Please tag _points_ and not _ways_. If ways already exist, consider adding a poi
 
 `payment:bitcoin=yes` - This is a very popular legacy tag implying both `currency:XBT=yes` and `payment:onchain=yes`. You should remove the `payment:bitcoin=yes` tag when adding the `currency:XBT=yes` tag.
 
-`currency:BTC=yes` - This is a less popular tag, although has some use.
+`currency:BTC=yes` - This is a less popular tag, although you should remove it when adding the `currency:XBT=yes` tag.
 
 We still search for these tags for general display in the apps, but we won't be specific on the payment types supported. You should consider removing them and updating with the current tagging rules.
