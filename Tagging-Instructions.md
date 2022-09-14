@@ -2,10 +2,10 @@
 
 We'll have a form on our website soon. In the meantime hit us up on the [BTC Map Discord](https://discord.gg/wPqva83uzq).
 
-You'll be editing like a Shadowy Supercoder in no time!
+You'll be editing like a Shadowy Supertagger in no time!
 
 
-# Shadowy Supercoders
+# Shadowy Supertaggers
 
 Once you have an OpenStreetMap account, you can use the [OSM iD web app](https://learnosm.org/en/beginner/id-editor/#the-id-editor) to edit the maps directly on [OpenStreetMap.org](https://www.openstreetmap.org/edit).
 
