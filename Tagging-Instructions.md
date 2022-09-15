@@ -1,9 +1,12 @@
+# Introduction
+
+BTC Map uses an open source database provided by [OpenStreetMap](https://www.openstreetmap.org). If you are serious about adding and maintaining some bitcoin-accepting places in your area, you should consider opening an OSM account and submitting your changes via their website.
+
 # Noobs
 
-We'll have a form on our website soon. In the meantime hit us up on the [BTC Map Discord](https://discord.gg/wPqva83uzq).
+If you only want to add a few places and you aren't planning to maintain them, there is a [simple form](https://btcmap.org/add-location) you can fill and our community will add your data to the OSM database. Our resources are limited so try not to abuse that option.
 
-You'll be editing like a Shadowy Supertagger in no time!
-
+You can also hit us up on the [BTC Map Discord](https://discord.gg/wPqva83uzq) if you have any questions. You'll be editing like a Shadowy Supertagger in no time!
 
 # Shadowy Supertaggers
 
