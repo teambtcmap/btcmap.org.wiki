@@ -40,4 +40,4 @@ Please tag _points_ and not _ways_. If ways already exist, consider adding a poi
 
 We still search for these tags for general display in the apps, but we won't be specific on the payment types supported. You should consider removing them and updating with the current tagging rules.
 
-Here is the [full list](https://data.btcmap.org/legacy-nodes.html) of the legacy places and you are welcome to verify them. Clicking on any place in that list will open an OSM editor. If the place still exists, just remove `payment:bitcoin=yes` and add `currency:XBT=yes`, if the place doesn't exist, you can remove it from OSM. In a case when a place still exists but no longer accepts bitcoins, you can just strip the `payment:bitcoin=yes` tag.
+Here is the [full list](https://data.btcmap.org/legacy-nodes.html) of the legacy places and you are welcome to verify them. Clicking on any place in that list will open an OSM editor. If the place still exists, modify it using the guidance above. If the place doesn't exist, you can remove it from OSM. In a case when a place still exists but no longer accepts bitcoins, simply remove the `payment:bitcoin=yes` tag.
