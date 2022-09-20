@@ -20,15 +20,23 @@ Please tag _points_ and not _ways_. If ways already exist, consider adding a poi
 
 ## Required tags
 
-`currency:XBT=yes` - This denotes the Bitcoin *currency* is generally accepted.
+`currency:XBT=yes` - This denotes the Bitcoin *currency* is generally accepted, but doesn't specify the supported *payment types*.
 
-## Optional tags
+## Strongly recommended tags
 
-`payment:onchain=yes` - This denotes that onchain *payments* are accepted.
+The following tags drive the behaviour of our apps and so please be as specific as you can when tagging.
 
-`payment:lightning=yes` - This denotes that Lightning *payments* are accepted.
+`payment:onchain=yes` - Denotes that on-chain payments *are* accepted.
 
-`payment:lightning_contactless=yes` - This denotes that NFC Lightning *payments* are accepted.
+`payment:onchain=no` - Denotes that on-chain payments *are not* accepted.
+
+`payment:lightning=yes` - This denotes that Lightning payments *are* accepted.
+
+`payment:lightning=no` - This denotes that Lightning payments *are not* accepted.
+
+`payment:lightning_contactless=yes` - This denotes that NFC Lightning payments *are* accepted.
+
+`payment:lightning_contactless=no` - This denotes that NFC Lightning payments *are not* accepted.
 
 `survey:date=yyyy-mm-dd` - This helps mappers know how current the data is. You should verify all data if using this.
 
@@ -38,6 +46,6 @@ Please tag _points_ and not _ways_. If ways already exist, consider adding a poi
 
 `currency:BTC=yes` - This is a [a less popular legacy tag](https://taginfo.openstreetmap.org/tags/currency:BTC=yes#overview), although you should remove it when adding the `currency:XBT=yes` tag.
 
-We still search for these tags for general display in the apps, but we won't be specific on the payment types supported. You should consider removing them and updating with the current tagging rules.
+We still search for these legacy tags for general display in the apps, but we won't be specific on the payment types supported. You should really removing them when updating with the current tagging rules.
 
 Here is the [full list](https://data.btcmap.org/legacy-nodes.html) of the legacy places and you are encouraged to verify them. Clicking on any place in that list will open the [OSM iD editor](https://learnosm.org/en/beginner/id-editor/#the-id-editor). If the place still exists, modify it using the guidance above. If the place doesn't exist, you can remove it from OSM. In a case when a place still exists but no longer accepts bitcoins, simply remove the `payment:bitcoin=yes` tag.
